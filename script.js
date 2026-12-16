@@ -159,7 +159,7 @@ document.getElementById('btn-pdf').onclick = () => {
     doc.setFontSize(9); doc.setFont("helvetica", "normal");
     doc.text(`Prefeitura Municipal de: ${mun}`, 10, 50); 
     doc.text(`CNPJ: ${cnpj}`, 10, 56);
-    doc.text(`Plano vigente até: 31/12/2026`, 120, 50); 
+    doc.text(`Plano vigente até: 31/12/2027`, 120, 50); 
     doc.text(`Data da reformulação: ${hoje}`, 120, 56);
 
     const getItens = (tipo) => {
